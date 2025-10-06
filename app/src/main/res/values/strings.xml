@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My App</string>
+    <string-array name="prodi">
+        <item>Manajemen</item>
+        <item>Akuntansi</item>
+        <item>Hukum</item>
+        <item>Industri</item>
+        <item>Informatika</item>
+        <item>Arsitektur</item>
+        <item>Akupuntur</item>
+    </string-array>
+</resources>
